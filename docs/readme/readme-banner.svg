@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" role="img" aria-label="Banner ClassTon, belajar Python langsung di browser">
+  <rect width="1600" height="640" fill="#0b1226"/>
+  <polygon points="1180,470 1420,150 1500,470" fill="#22d3ee" opacity="0.85"/>
+  <polygon points="1080,470 1280,230 1400,470" fill="#a3e635" opacity="0.75"/>
+  <polygon points="1260,470 1400,300 1470,470" fill="#fb923c" opacity="0.8"/>
+  <text x="110" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="118" font-weight="700" fill="#f8fafc">ClassTon</text>
+  <text x="114" y="350" font-family="Segoe UI, Arial, sans-serif" font-size="44" fill="#a5f3fc">Belajar Python langsung di browser</text>
+  <text x="114" y="420" font-family="Consolas, monospace" font-size="36" fill="#a3e635">print("Halo, Python!")</text>
+</svg>
